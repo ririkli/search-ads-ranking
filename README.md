@@ -8,7 +8,6 @@
 
 | Версия | Ключевые изменения | Public Test NDCG@10 |
 | :--- | :--- | :---: |
-| Ориентир из условия | Базовый ориентир | `0.28773131` | — |
 | **v1** | LightGBM (`LambdaRank` + `ExpectedGain`), базовый TF-IDF | `0.29184368` |
 | **v2** | Char/Translit TF-IDF, BM25, LOO-центроид выдачи, сдвиг-инвариантная история, 5-Fold GroupKFold | `0.29704810` |
 | **v3** | OOF Ridge по тексту, сущностные и дубликатные признаки (`query`, `title`, `item_id`), Inner-OOF TE, Residual Boosting, `CatBoost (YetiRank + Residual Cond)`, Stage-2 Reranker | `0.31528867` |
